@@ -1,0 +1,9 @@
+{
+  "name": "india-dev-utils",
+  "version": "1.0.0",
+  "description": "Simple validators for Indian developers - IFSC, PAN, UPI, mobile number, pincode",
+  "main": "index.js",
+  "keywords": ["india", "ifsc", "pan", "upi", "validator", "utils"],
+  "author": "yourusername",
+  "license": "MIT"
+}
