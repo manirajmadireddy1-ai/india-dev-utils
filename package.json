@@ -1,0 +1,12 @@
+{
+  "name": "india-dev-utils",
+  "version": "1.0.0",
+  "description": "Simple validators for Indian developers - IFSC, PAN, UPI, mobile number, pincode, GSTIN, Aadhaar format",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["india", "ifsc", "pan", "upi", "gstin", "aadhaar", "validator", "utils"],
+  "author": "yourusername",
+  "license": "MIT"
+}
